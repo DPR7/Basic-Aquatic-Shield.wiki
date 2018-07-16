@@ -13,3 +13,5 @@ Maar nu eerst even verder..
 Om de adapter te laten functioneren is wel wat technische kennis nodig. Zo dient u zelf alle componenten aan te schaffen en op de print te monteren. Ook de bedrading van de sensoren vergt enige handigheid en ervaring.
 
 Daar naast heeft u wat basis kennis nodig van Arduino en de IDE. De IDE is een programma waar mee u een Arduino Nano kunt programmeren. Het B.A.S. programma maakt gebruik van Libraries en daarvan zijn er enkele nodig.
+
+[Naar het Engelse instructable verhaal >](http://aquapoeder.nl/?page_id=158)
