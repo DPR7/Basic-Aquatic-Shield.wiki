@@ -1,3 +1,5 @@
+![B.A.S.](http://home.planet.nl/~loon0781/BAS3B.jpg)
+
 # Basic Aquatic Shield – Introductie
 
 De Basic Aquatic Shield is een kleine adapter voor de Arduino Nano. Op de adapter kunnen een aantal sensoren worden aangesloten. De eenheden die de sensoren waarnemen worden daarna verwerkt. Vervolgens worden deze waardes aangegeven op een LCD scherm.
