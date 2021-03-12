@@ -16,4 +16,4 @@ Om de adapter te laten functioneren is wel wat technische kennis nodig. Zo dient
 
 Daar naast heeft u wat basis kennis nodig van Arduino en de IDE. De IDE is een programma waar mee u een Arduino Nano kunt programmeren. Het B.A.S. programma maakt gebruik van Libraries en daarvan zijn er enkele nodig.
 
-[Naar het Engelse instructable verhaal >](http://aquapoeder.nl/?page_id=158)
+
