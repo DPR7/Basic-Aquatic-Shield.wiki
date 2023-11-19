@@ -1,4 +1,4 @@
-![B.A.S.](http://home.planet.nl/~loon0781/BAS3B.jpg)
+![B.A.S.](http://test.aquapoeder.nl/BAS3B.jpg)
 
 # Basic Aquatic Shield – Introductie
 
